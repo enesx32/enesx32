@@ -56,18 +56,8 @@ Mostly Rust and C++. Python for small scripts, Assembly for experimentation.
 
 ## Current Projects
 
-### Zinc Desktop
-A continuation of Zinc OS, rebuilt with a focus on a desktop environment.
+### Unblockable AI for my school
+GhostAI is an ai agent that uses free models from kilo
 
 ### Astral Client
-A Counter-Strike 2 client forked from [avitran0](https://github.com/avitran0/deadlocked).
-# about
-
-I'm interested in **systems programming, low-level software, terminal applications, and computer architecture**.
-
-Most of what I build starts with a simple question:
-
-> *"How does this actually work underneath?"*
-
-That usually turns into a project.
-
+A Counter-Strike 2 hacks forked from [avitran0](https://github.com/avitran0/deadlocked).
